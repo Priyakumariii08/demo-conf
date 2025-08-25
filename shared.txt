@@ -1,0 +1,2 @@
+shared line: from HEAD
+shared line: from feature-A
